@@ -261,8 +261,8 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Test_idex_X_Y_Z_E1_PLA_7m56s.gcode\",\"job_id\":\"00002E\",\"object_height\":0.8,\"start_time\":1795979763.6039727}",
-        "outlines": "{\"filename\":\"Test_idex_X_Y_Z_E1_PLA_7m56s.gcode\",\"objects\":[[[141.9,141.9],[208.1,141.9],[208.1,208.1],[141.9,208.1],[141.9,141.9]]]}"
+        "last_occupied": "{\"filename\":\"pa_pattern_120_3000_PLA_7m51s.gcode\",\"job_id\":\"00002F\",\"object_height\":0.8,\"start_time\":1795980963.2404099}",
+        "outlines": "{\"filename\":\"pa_pattern_120_3000_PLA_7m51s.gcode\",\"objects\":[[[25.0,25.0],[325.0,25.0],[325.0,325.0],[25.0,325.0],[25.0,25.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
