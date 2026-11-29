@@ -51,6 +51,11 @@
   "motion": {
     "jog_mode": 2
   },
+  "plugin_self_heal": {
+    "relinked_for": "",
+    "restarted_for_bundled": "1.4.2",
+    "restarted_for_reported": "1.4.1"
+  },
   "print_start_history": {
     "entries": [
       {
