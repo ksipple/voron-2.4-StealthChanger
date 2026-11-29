@@ -53,8 +53,8 @@
   },
   "plugin_self_heal": {
     "relinked_for": "",
-    "restarted_for_bundled": "1.4.2",
-    "restarted_for_reported": "1.4.1"
+    "restarted_for_bundled": "",
+    "restarted_for_reported": ""
   },
   "print_start_history": {
     "entries": [
@@ -253,8 +253,8 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Test_idex_X_Y_Z_E1_PLA_8m0s.gcode\",\"job_id\":\"000029\",\"object_height\":0.8,\"start_time\":1795914274.03893}",
-        "outlines": "{\"filename\":\"Test_idex_X_Y_Z_E1_PLA_8m0s.gcode\",\"objects\":[[[141.9,141.9],[208.1,141.9],[208.1,208.1],[141.9,208.1],[141.9,141.9]]]}"
+        "last_occupied": "{\"filename\":\"Die and Dots_PLA_46m26s.gcode\",\"job_id\":\"00002A\",\"object_height\":20.0,\"start_time\":1795915443.8564403}",
+        "outlines": "{\"filename\":\"Die and Dots_PLA_46m36s.gcode\",\"objects\":[[[165.0,167.5],[165.1,166.7],[165.7,165.8],[166.4,165.3],[167.2,165.0],[182.6,165.0],[183.4,165.2],[184.1,165.6],[184.8,166.5],[185.0,167.5],[185.0,182.6],[184.9,183.3],[184.4,184.1],[183.6,184.8],[182.5,185.0],[167.4,185.0],[166.6,184.8],[165.9,184.4],[165.3,183.6],[165.0,182.6],[165.0,167.5]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -331,7 +331,7 @@
             "temperature_sensor CB1",
             "temperature_sensor octopus_mcu"
           ],
-          "timestamp": "2026-11-29T01:04:22Z"
+          "timestamp": "2026-11-29T01:27:29Z"
         },
         "optional": [
           "neopixel T0_hotend_rgb"
@@ -377,20 +377,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 5.6202777777785595
+            "used_h": 5.660833333334121
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 5.6202777777785595
+            "used_h": 5.660833333334121
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 5.6202777777785595
+            "used_h": 5.660833333334121
           }
         },
-        "total_h": 5.6202777777785595
+        "total_h": 5.660833333334121
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
