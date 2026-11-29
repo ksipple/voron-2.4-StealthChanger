@@ -248,8 +248,8 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Die and Dots_PLA_44m37s.gcode\",\"job_id\":\"000025\",\"object_height\":20.0,\"start_time\":1795392036.4704406}",
-        "outlines": "{\"filename\":\"Die and Dots_PLA_44m37s.gcode\",\"objects\":[[[165.0,167.5],[165.1,166.7],[165.7,165.8],[166.4,165.3],[167.2,165.0],[182.6,165.0],[183.4,165.2],[184.1,165.6],[184.8,166.5],[185.0,167.5],[185.0,182.6],[184.9,183.3],[184.4,184.1],[183.6,184.8],[182.5,185.0],[167.4,185.0],[166.6,184.8],[165.9,184.4],[165.3,183.6],[165.0,182.6],[165.0,167.5]]]}"
+        "last_occupied": "{\"filename\":\"Test_idex_X_Y_Z_E1_PLA_8m0s.gcode\",\"job_id\":\"000026\",\"object_height\":0.8,\"start_time\":1795913112.9832613}",
+        "outlines": "{\"filename\":\"Test_idex_X_Y_Z_E1_PLA_8m0s.gcode\",\"objects\":[[[141.9,141.9],[208.1,141.9],[208.1,208.1],[141.9,208.1],[141.9,141.9]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
