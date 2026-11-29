@@ -49,7 +49,7 @@
   "language": "en",
   "log_path": "/tmp/helixscreen.log",
   "motion": {
-    "jog_mode": 2
+    "jog_mode": 1
   },
   "plugin_self_heal": {
     "relinked_for": "",
