@@ -479,7 +479,7 @@
                   "col": 10,
                   "colspan": 2,
                   "config": {
-                    "led": "macro:Lights"
+                    "led": "all"
                   },
                   "enabled": true,
                   "id": "led",
