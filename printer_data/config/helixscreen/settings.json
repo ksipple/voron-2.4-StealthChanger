@@ -263,7 +263,7 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"container_50x50_nocore_v2_PLA_3h48m.gcode\",\"job_id\":\"000039\",\"object_height\":46.8,\"start_time\":1796774366.604346}",
+        "last_occupied": "{\"filename\":\"container_50x50_nocore_v2_PLA_3h48m.gcode\",\"job_id\":\"00003A\",\"object_height\":46.8,\"start_time\":1796827768.3728344}",
         "outlines": "{\"filename\":\"container_50x50_nocore_v2_PLA_3h48m.gcode\",\"objects\":[[[173.8,177.5],[223.8,177.5],[223.8,227.5],[173.8,227.5]],[[173.8,122.5],[223.8,122.5],[223.8,172.5],[173.8,172.5]],[[126.2,150.0],[176.2,150.0],[176.2,200.0],[126.2,200.0]]]}"
       },
       "default_macros": {
@@ -416,20 +416,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 23.38027777777935
+            "used_h": 27.138055555569732
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 23.38027777777935
+            "used_h": 27.138055555569732
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 23.38027777777935
+            "used_h": 27.138055555569732
           }
         },
-        "total_h": 23.38027777777935
+        "total_h": 27.138055555569732
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -905,10 +905,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.31506484746932983
+        "heat_rate": 0.3138420879840851
       },
       "heater_bed": {
-        "heat_rate": 5.914121150970459
+        "heat_rate": 9.810823440551758
       }
     }
   },
