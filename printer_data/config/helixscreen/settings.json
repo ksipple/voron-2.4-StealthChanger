@@ -53,9 +53,9 @@
   },
   "plugin_self_heal": {
     "relinked_for": "",
-    "restarted_for_bundled": "1.4.4",
-    "restarted_for_reported": "1.4.3",
-    "restarted_moonraker": "a4f07b6e-fc37-4d05-92aa-efe946f8545b/168055@69683521"
+    "restarted_for_bundled": "",
+    "restarted_for_reported": "",
+    "restarted_moonraker": ""
   },
   "print_start_history": {
     "entries": [
