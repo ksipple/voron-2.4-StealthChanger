@@ -867,7 +867,7 @@
       },
       "printer_name": "StealthChanger",
       "remote_screen": {
-        "control": false,
+        "control": true,
         "enabled": true
       },
       "remote_screen_webcam_uid": "a70326a8-fb0e-4d15-a86b-443f3fe3588f",
