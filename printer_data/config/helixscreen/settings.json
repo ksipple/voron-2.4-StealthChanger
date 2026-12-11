@@ -868,10 +868,10 @@
       "printer_name": "StealthChanger",
       "remote_screen": {
         "control": false,
-        "enabled": true,
-        "webcam": true
+        "enabled": false,
+        "webcam": false
       },
-      "remote_screen_webcam_uid": "4e38cce9-623e-46ef-8a4e-d50750e5532d",
+      "remote_screen_webcam_uid": "",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
