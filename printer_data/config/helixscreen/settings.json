@@ -322,6 +322,8 @@
             "fan_generic T2_partfan",
             "heater_fan T3_hotend_fan",
             "fan_generic T3_partfan",
+            "heater_fan T4_hotend_fan",
+            "fan_generic T4_partfan",
             "controller_fan controller_fan"
           ],
           "filament_sensors": [],
@@ -330,7 +332,8 @@
             "extruder",
             "extruder1",
             "extruder2",
-            "extruder3"
+            "extruder3",
+            "extruder4"
           ],
           "leds": [
             "neopixel caselight",
@@ -341,17 +344,20 @@
             "output_pin T2_rled",
             "neopixel T2",
             "output_pin T3_rled",
-            "neopixel T3"
+            "neopixel T3",
+            "output_pin T4_rled",
+            "neopixel T4"
           ],
           "sensors": [
             "temperature_sensor T0_EBB36",
             "temperature_sensor T1_EBB36",
             "temperature_sensor T2_EBB36",
             "temperature_sensor T3_EBB36",
+            "temperature_sensor T4_EBB36",
             "temperature_sensor CB1",
             "temperature_sensor octopus_mcu"
           ],
-          "timestamp": "2026-12-21T02:06:20Z"
+          "timestamp": "2026-12-21T17:05:37Z"
         },
         "optional": [
           "neopixel T0_hotend_rgb"
