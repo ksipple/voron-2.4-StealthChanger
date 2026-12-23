@@ -264,7 +264,7 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"sc_chip_PLA_45m36s.gcode\",\"job_id\":\"00003C\",\"object_height\":3.0,\"start_time\":1798057590.075304}",
+        "last_occupied": "{\"filename\":\"sc_chip_PLA_45m36s.gcode\",\"job_id\":\"00003D\",\"object_height\":3.0,\"start_time\":1798057822.459184}",
         "outlines": "{\"filename\":\"sc_chip_PLA_45m36s.gcode\",\"objects\":[[[155.0,155.0],[195.0,155.0],[195.0,195.0],[155.0,195.0]]]}"
       },
       "default_macros": {
