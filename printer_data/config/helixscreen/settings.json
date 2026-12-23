@@ -264,8 +264,8 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"advent calender sled_PLA_4m56s.gcode\",\"job_id\":\"00003B\",\"object_height\":9.2,\"start_time\":1796843465.9332852}",
-        "outlines": "{\"filename\":\"advent calender sled_PLA_4m56s.gcode\",\"objects\":[[[158.0,178.2],[187.4,162.9],[192.0,171.8],[162.6,187.1],[158.0,178.2]]]}"
+        "last_occupied": "{\"filename\":\"sc_chip_PLA_45m36s.gcode\",\"job_id\":\"00003C\",\"object_height\":3.0,\"start_time\":1798057590.075304}",
+        "outlines": "{\"filename\":\"sc_chip_PLA_45m36s.gcode\",\"objects\":[[[155.0,155.0],[195.0,155.0],[195.0,195.0],[155.0,195.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
