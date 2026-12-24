@@ -65,9 +65,9 @@
   },
   "plugin_self_heal": {
     "relinked_for": "",
-    "restarted_for_bundled": "",
-    "restarted_for_reported": "",
-    "restarted_moonraker": ""
+    "restarted_for_bundled": "1.4.6",
+    "restarted_for_reported": "1.4.5",
+    "restarted_moonraker": "1c2eb3f8-db99-4a44-b3f8-99ccd286bdd4/30794@18813"
   },
   "print_start_history": {
     "entries": [
@@ -371,7 +371,7 @@
             "temperature_sensor CB1",
             "temperature_sensor octopus_mcu"
           ],
-          "timestamp": "2026-12-24T20:57:26Z"
+          "timestamp": "2026-12-24T20:57:56Z"
         },
         "optional": [
           "neopixel T0_hotend_rgb"
