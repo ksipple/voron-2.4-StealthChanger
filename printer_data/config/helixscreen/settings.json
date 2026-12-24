@@ -270,8 +270,8 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"T3-pa_pattern_120_3000_PLA_7m51s.gcode\",\"job_id\":\"00004E\",\"object_height\":0.8,\"start_time\":1798130760.7181265}",
-        "outlines": "{\"filename\":\"T3-pa_pattern_120_3000_PLA_7m51s.gcode\",\"objects\":[[[25.0,25.0],[325.0,25.0],[325.0,325.0],[25.0,325.0],[25.0,25.0]]]}"
+        "last_occupied": "{\"filename\":\"MultiColor_Tetris_D6_Dice_PLA_1h20m.gcode\",\"job_id\":\"00004F\",\"object_height\":22.0,\"start_time\":1798132044.6210349}",
+        "outlines": "{\"filename\":\"MultiColor_Tetris_D6_Dice_PLA_1h20m.gcode\",\"objects\":[[[164.0,165.6],[165.6,164.0],[184.4,164.0],[186.0,165.6],[186.0,184.4],[184.4,186.0],[165.6,186.0],[164.0,184.4],[164.0,165.6]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
