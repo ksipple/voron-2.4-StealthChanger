@@ -268,7 +268,7 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"23-Test_idex_X_Y_Z_E1_PLA_8m1s.gcode\",\"job_id\":\"000046\",\"object_height\":0.8,\"start_time\":1798077504.2766745}",
+        "last_occupied": "{\"filename\":\"23-Test_idex_X_Y_Z_E1_PLA_8m1s.gcode\",\"job_id\":\"000047\",\"object_height\":0.8,\"start_time\":1798079055.0429645}",
         "outlines": "{\"filename\":\"23-Test_idex_X_Y_Z_E1_PLA_8m1s.gcode\",\"objects\":[[[177.5,178.4],[243.7,178.4],[243.7,244.6],[177.5,244.6],[177.5,178.4]]]}"
       },
       "default_macros": {
