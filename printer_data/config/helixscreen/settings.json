@@ -366,7 +366,7 @@
             "temperature_sensor CB1",
             "temperature_sensor octopus_mcu"
           ],
-          "timestamp": "2026-12-25T18:14:27Z"
+          "timestamp": "2026-12-25T18:33:51Z"
         },
         "optional": [
           "neopixel T0_hotend_rgb"
