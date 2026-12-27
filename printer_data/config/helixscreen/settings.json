@@ -72,18 +72,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 80,
-        "phases": {
-          "BED_MESH": 40,
-          "PURGING": 69,
-          "QGL": 120
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798140674,
-        "total": 399,
-        "window": 1
-      },
-      {
         "heating": 181,
         "phases": {
           "BED_MESH": 44,
@@ -257,6 +245,18 @@
         "timestamp": 1798379497,
         "total": 627,
         "window": 1
+      },
+      {
+        "heating": 108,
+        "phases": {
+          "BED_MESH": 60,
+          "PURGING": 105,
+          "QGL": 57
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798380918,
+        "total": 397,
+        "window": 1
       }
     ]
   },
@@ -266,8 +266,8 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"stormtrooper_ornament_PLA_3h59m.gcode\",\"job_id\":\"000060\",\"object_height\":55.0,\"start_time\":1798378869.598578}",
-        "outlines": "{\"filename\":\"stormtrooper_ornament_PLA_3h59m.gcode\",\"objects\":[[[135.1,167.2],[184.3,167.2],[184.3,215.8],[135.1,215.8]],[[188.6,187.4],[190.5,179.3],[193.8,169.7],[194.7,168.0],[195.9,166.4],[196.8,165.8],[197.7,165.3],[205.2,163.2],[209.3,162.6],[213.4,163.2],[221.3,165.5],[222.8,166.4],[224.0,168.0],[224.7,169.3],[236.3,195.2],[236.5,196.2],[236.5,198.2],[235.9,200.2],[234.7,201.8],[233.0,203.0],[231.1,203.7],[213.1,204.8],[207.9,204.6],[205.4,204.2],[203.1,203.5],[201.0,202.5],[197.0,199.9],[195.2,198.2],[193.6,196.3],[192.6,194.9],[188.6,187.4]]]}"
+        "last_occupied": "{\"filename\":\"darth-vader-ornament_PLA_2h46m.gcode\",\"job_id\":\"000061\",\"object_height\":55.0,\"start_time\":1798380521.0879405}",
+        "outlines": "{\"filename\":\"darth-vader-ornament_PLA_2h46m.gcode\",\"objects\":[[[166.6,131.9],[215.8,131.9],[215.8,180.5],[166.6,180.5]],[[134.2,169.5],[183.4,169.5],[183.4,218.1],[134.2,218.1]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -434,20 +434,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 32.75333333335671
+            "used_h": 34.211944444454055
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 32.75333333335671
+            "used_h": 34.211944444454055
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 32.75333333335671
+            "used_h": 34.211944444454055
           }
         },
-        "total_h": 32.75333333335671
+        "total_h": 34.211944444454055
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -929,10 +929,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.3185279369354248
+        "heat_rate": 0.254998117685318
       },
       "heater_bed": {
-        "heat_rate": 6.422141075134277
+        "heat_rate": 5.264719486236572
       }
     }
   },
