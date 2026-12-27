@@ -72,19 +72,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 142,
-        "phases": {
-          "BED_MESH": 264,
-          "CLEANING": 1,
-          "PURGING": 41,
-          "QGL": 83
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798129851,
-        "total": 584,
-        "window": 1
-      },
-      {
         "heating": 41,
         "phases": {
           "BED_MESH": 285,
@@ -259,6 +246,19 @@
         "timestamp": 1798335265,
         "total": 350,
         "window": 1
+      },
+      {
+        "heating": 92,
+        "phases": {
+          "BED_MESH": 61,
+          "PURGING": 32,
+          "QGL": 8
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1798335643,
+        "total": 242,
+        "window": 1
       }
     ]
   },
@@ -268,8 +268,8 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"T1-FirstLayerCalibration-FirstLayer_PLA_2m54s.gcode\",\"job_id\":\"00005C\",\"object_height\":0.2,\"start_time\":1798334915.6788921}",
-        "outlines": "{\"filename\":\"T1-FirstLayerCalibration-FirstLayer_PLA_2m54s.gcode\",\"objects\":[[[145.0,131.8],[205.0,131.8],[205.0,218.2],[145.0,218.2],[145.0,131.8]]]}"
+        "last_occupied": "{\"filename\":\"T2-FirstLayerCalibration-FirstLayer_PLA_2m54s.gcode\",\"job_id\":\"00005D\",\"object_height\":0.2,\"start_time\":1798335401.4968553}",
+        "outlines": "{\"filename\":\"T2-FirstLayerCalibration-FirstLayer_PLA_2m54s.gcode\",\"objects\":[[[145.0,131.8],[205.0,131.8],[205.0,218.2],[145.0,218.2],[145.0,131.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -436,20 +436,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 32.38305555558242
+            "used_h": 32.419722222248744
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 32.38305555558242
+            "used_h": 32.419722222248744
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 32.38305555558242
+            "used_h": 32.419722222248744
           }
         },
-        "total_h": 32.38305555558242
+        "total_h": 32.419722222248744
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -931,7 +931,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.3136059045791626
+        "heat_rate": 0.2391788363456726
       },
       "heater_bed": {
         "heat_rate": 5.912359237670898
