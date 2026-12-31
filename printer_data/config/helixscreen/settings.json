@@ -266,7 +266,7 @@
         "number_lanes_from_zero": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"nanovna-sol-holder_PLA_20m16s.gcode\",\"job_id\":\"000062\",\"object_height\":12.0,\"start_time\":1798742967.4190495}",
+        "last_occupied": "{\"filename\":\"nanovna-sol-holder_PLA_20m16s.gcode\",\"job_id\":\"000063\",\"object_height\":12.0,\"start_time\":1798744757.9900286}",
         "outlines": "{\"filename\":\"nanovna-sol-holder_PLA_20m16s.gcode\",\"objects\":[[[161.7,174.6],[168.1,163.6],[168.8,163.4],[181.2,163.4],[181.9,163.6],[188.3,174.6],[188.1,175.4],[181.9,186.1],[181.4,186.6],[168.6,186.6],[168.1,186.1],[161.9,175.4],[161.7,174.6]]]}"
       },
       "default_macros": {
