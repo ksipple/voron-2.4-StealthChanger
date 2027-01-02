@@ -321,7 +321,11 @@
           "heater_fan T1_hotend_fan",
           "fan_generic T1_partfan",
           "heater_fan T2_hotend_fan",
-          "fan_generic T2_partfan"
+          "fan_generic T2_partfan",
+          "heater_fan T3_hotend_fan",
+          "fan_generic T3_partfan",
+          "heater_fan T4_hotend_fan",
+          "fan_generic T4_partfan"
         ],
         "last_snapshot": {
           "fans": [
