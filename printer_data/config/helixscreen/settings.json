@@ -319,7 +319,9 @@
           "filament_switch_sensor O2_sensor",
           "filament_switch_sensor T0_fil_det",
           "heater_fan T1_hotend_fan",
-          "fan_generic T1_partfan"
+          "fan_generic T1_partfan",
+          "heater_fan T2_hotend_fan",
+          "fan_generic T2_partfan"
         ],
         "last_snapshot": {
           "fans": [
